@@ -1,0 +1,10 @@
+{
+  "name": "Language Name",
+  "code": "xx",
+  "translations": {
+    "Yeni tarama": "Translate this interface label",
+    "TARAMA SONUÇLARI": "Translate this section heading",
+    "Taramayı başlat": "Translate this action",
+    "Birleştirilmiş envanter / topoloji": "Translate this view name"
+  }
+}
